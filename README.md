@@ -15,8 +15,10 @@ Ranking metrics for TREC qrels and run files. The library parses the standard fo
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-ranking-metrics
+pip install "git+https://github.com/Trysac/u229-ranking-metrics"
 ```
 
 The import package is `ranking_metrics`.
